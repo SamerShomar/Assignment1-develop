@@ -1,3 +1,59 @@
 <resources>
-    <string name="app_name">Assignment_1</string>
+    <string name="app_name">Tasky</string>
+
+    <!-- Task list -->
+    <string name="title_tasks">My Tasks</string>
+    <string name="add_task">Add Task</string>
+    <string name="empty_title">No tasks yet</string>
+    <string name="empty_message">Tap \"Add Task\" to create your first one.</string>
+    <plurals name="task_count">
+        <item quantity="one">%d task</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+    <string name="task_photo">Task photo</string>
+    <string name="site_format">Site: %s</string>
+
+    <!-- Add task -->
+    <string name="title_new_task">New Task</string>
+    <string name="tap_to_add_photo">Tap to add a photo</string>
+    <string name="photo_optional">Optional</string>
+    <string name="change_photo">Change photo</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="hint_title">Task title</string>
+    <string name="hint_location">Site / location</string>
+    <string name="label_priority">Priority</string>
+    <string name="label_status">Status</string>
+    <string name="save_task">Save Task</string>
+    <string name="error_title_required">Please enter a title</string>
+    <string name="error_location_required">Please enter a location</string>
+    <string name="error_image_failed">Couldn\'t load that image. Try another one.</string>
+    <string name="loading_photo">Loading photo…</string>
+    <string name="task_saved">Task saved</string>
+    <string name="discard_title">Discard this task?</string>
+    <string name="discard_message">Your changes will be lost.</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+
+    <!-- Priority / status labels -->
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="priority_critical">Critical</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Details -->
+    <string name="title_task_details">Task Details</string>
+    <string name="created_format">Created %s</string>
+    <string name="mark_in_progress">Mark as In Progress</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="delete_task">Delete Task</string>
+    <string name="delete_confirm_title">Delete this task?</string>
+    <string name="delete_confirm_message">This can\'t be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="status_updated">Status changed to %s</string>
+    <string name="navigate_up">Back</string>
 </resources>

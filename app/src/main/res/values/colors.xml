@@ -2,4 +2,25 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="brand_primary">#FF3949AB</color>
+    <color name="brand_on_primary">#FFFFFFFF</color>
+    <color name="brand_primary_container">#FFDDE1FF</color>
+    <color name="brand_on_primary_container">#FF00105C</color>
+    <color name="brand_primary_dark">#FFB8C3FF</color>
+    <color name="brand_on_primary_dark">#FF0B1F8C</color>
+    <color name="brand_primary_container_dark">#FF2A3A9E</color>
+    <color name="brand_on_primary_container_dark">#FFDDE1FF</color>
+
+    <!-- Priority badges -->
+    <color name="priority_low">#FF2E7D32</color>
+    <color name="priority_medium">#FF1565C0</color>
+    <color name="priority_high">#FFEF6C00</color>
+    <color name="priority_critical">#FFC62828</color>
+
+    <!-- Status -->
+    <color name="status_pending">#FF757575</color>
+    <color name="status_in_progress">#FF1565C0</color>
+    <color name="status_completed">#FF2E7D32</color>
 </resources>
