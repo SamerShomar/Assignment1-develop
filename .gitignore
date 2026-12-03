@@ -22,3 +22,7 @@ app/build/
 .claude/
 CLAUDE.md
 CLAUDE.local.md
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
